@@ -1,8 +1,8 @@
 # Blocklist for use with hosts files to block ads, trackers, and other nasty things
 # For more information about this list, see: https://pgl.yoyo.org/adservers/
 # ----
-# last updated:           Sun, 29 Nov 2026 13:53:29 GMT
-# entries:                3570
+# last updated:           Tue, 29 Dec 2026 11:22:49 GMT
+# entries:                3572
 # format:                 hosts (hosts -- in hosts file format)
 # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
 # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts
@@ -13,6 +13,7 @@
 # start date:    Fri, 06 Jun 2003 00:00:00
 
 
+DOMAIN-SUFFIX,1-1ads.com, reject
 DOMAIN-SUFFIX,101com.com, reject
 DOMAIN-SUFFIX,180hits.de, reject
 DOMAIN-SUFFIX,180searchassistant.com, reject
@@ -49,6 +50,7 @@ DOMAIN-SUFFIX,82o9v830.com, reject
 DOMAIN-SUFFIX,914trk.com, reject
 DOMAIN-SUFFIX,a-ads.com, reject
 DOMAIN-SUFFIX,a.bestcontentfood.top, reject
+DOMAIN-SUFFIX,a.gdfsnt.com, reject
 DOMAIN-SUFFIX,a.mktw.net, reject
 DOMAIN-SUFFIX,a.pemsrv.com, reject
 DOMAIN-SUFFIX,a.sakh.com, reject
@@ -204,7 +206,6 @@ DOMAIN-SUFFIX,adcast.deviantart.com, reject
 DOMAIN-SUFFIX,adcel.co, reject
 DOMAIN-SUFFIX,adcell.de, reject
 DOMAIN-SUFFIX,adcenter.net, reject
-DOMAIN-SUFFIX,adclick.com, reject
 DOMAIN-SUFFIX,adclient1.tucows.com, reject
 DOMAIN-SUFFIX,adcolony.com, reject
 DOMAIN-SUFFIX,adcomplete.com, reject
@@ -336,7 +337,6 @@ DOMAIN-SUFFIX,adremedy.com, reject
 DOMAIN-SUFFIX,adreporting.com, reject
 DOMAIN-SUFFIX,adrevolver.com, reject
 DOMAIN-SUFFIX,adriver.ru, reject
-DOMAIN-SUFFIX,adrolays.de, reject
 DOMAIN-SUFFIX,adrotate.de, reject
 DOMAIN-SUFFIX,adrotic.girlonthenet.com, reject
 DOMAIN-SUFFIX,adrta.com, reject
@@ -344,8 +344,6 @@ DOMAIN-SUFFIX,ads-bilek.com, reject
 DOMAIN-SUFFIX,ads-dev.pinterest.com, reject
 DOMAIN-SUFFIX,ads-game-187f4.firebaseapp.com, reject
 DOMAIN-SUFFIX,ads-img.mozilla.org, reject
-DOMAIN-SUFFIX,ads-impressions.com, reject
-DOMAIN-SUFFIX,ads-monitor.xyz, reject
 DOMAIN-SUFFIX,ads-twitter.com, reject
 DOMAIN-SUFFIX,ads.365.mk, reject
 DOMAIN-SUFFIX,ads.5ci.lt, reject
@@ -602,12 +600,12 @@ DOMAIN-SUFFIX,ads.yimg.com, reject
 DOMAIN-SUFFIX,ads.yldmgrimg.net, reject
 DOMAIN-SUFFIX,ads.youtube.com, reject
 DOMAIN-SUFFIX,ads.yumenetworks.com, reject
-DOMAIN-SUFFIX,ads.zorvec.name, reject
 DOMAIN-SUFFIX,ads1-adnow.com, reject
 DOMAIN-SUFFIX,ads1.msn.com, reject
 DOMAIN-SUFFIX,ads1.virtual-nights.com, reject
 DOMAIN-SUFFIX,ads10.speedbit.com, reject
 DOMAIN-SUFFIX,ads180.com, reject
+DOMAIN-SUFFIX,ads2-adnow.com, reject
 DOMAIN-SUFFIX,ads2.contentabc.com, reject
 DOMAIN-SUFFIX,ads2.femmefab.nl, reject
 DOMAIN-SUFFIX,ads2.gamecity.net, reject
@@ -685,7 +683,6 @@ DOMAIN-SUFFIX,adserver.portugalmail.net, reject
 DOMAIN-SUFFIX,adserver.pressboard.ca, reject
 DOMAIN-SUFFIX,adserver.sanomawsoy.fi, reject
 DOMAIN-SUFFIX,adserver.sciflicks.com, reject
-DOMAIN-SUFFIX,adserver.scr.sk, reject
 DOMAIN-SUFFIX,adserver.smgfiles.com, reject
 DOMAIN-SUFFIX,adserver.trojaner-info.de, reject
 DOMAIN-SUFFIX,adserver.tupolska.com, reject
@@ -693,6 +690,8 @@ DOMAIN-SUFFIX,adserver.twitpic.com, reject
 DOMAIN-SUFFIX,adserver.virginmedia.com, reject
 DOMAIN-SUFFIX,adserver.waggonerguide.com, reject
 DOMAIN-SUFFIX,adserver01.de, reject
+DOMAIN-SUFFIX,adserver1-images.backbeatmedia.com, reject
+DOMAIN-SUFFIX,adserver1.backbeatmedia.com, reject
 DOMAIN-SUFFIX,adserverplus.com, reject
 DOMAIN-SUFFIX,adserverpub.com, reject
 DOMAIN-SUFFIX,adserversolutions.com, reject
@@ -700,9 +699,11 @@ DOMAIN-SUFFIX,adserverxxl.de, reject
 DOMAIN-SUFFIX,adservice.google.com, reject
 DOMAIN-SUFFIX,adservice.google.com.mt, reject
 DOMAIN-SUFFIX,adserving.unibet.com, reject
+DOMAIN-SUFFIX,adservingfactory.com, reject
 DOMAIN-SUFFIX,adservingfront.com, reject
 DOMAIN-SUFFIX,adservrs.com, reject
 DOMAIN-SUFFIX,adservrs.com.edgekey.net, reject
+DOMAIN-SUFFIX,adsfac.eu, reject
 DOMAIN-SUFFIX,adsfac.net, reject
 DOMAIN-SUFFIX,adshrink.it, reject
 DOMAIN-SUFFIX,adside.com, reject
@@ -818,7 +819,6 @@ DOMAIN-SUFFIX,aerialapps.com, reject
 DOMAIN-SUFFIX,aerserv.com, reject
 DOMAIN-SUFFIX,af-ad.co.uk, reject
 DOMAIN-SUFFIX,affec.tv, reject
-DOMAIN-SUFFIX,affectionknit.com, reject
 DOMAIN-SUFFIX,affili.net, reject
 DOMAIN-SUFFIX,affiliate.1800flowers.com, reject
 DOMAIN-SUFFIX,affiliate.dtiserv.com, reject
@@ -837,6 +837,7 @@ DOMAIN-SUFFIX,afftracking.justanswer.com, reject
 DOMAIN-SUFFIX,afraidlanguage.com, reject
 DOMAIN-SUFFIX,agencysignals.com, reject
 DOMAIN-SUFFIX,agkn.com, reject
+DOMAIN-SUFFIX,agt.p.360.cn, reject
 DOMAIN-SUFFIX,ah-ha.com, reject
 DOMAIN-SUFFIX,ahalogy.com, reject
 DOMAIN-SUFFIX,aheadday.com, reject
@@ -862,8 +863,6 @@ DOMAIN-SUFFIX,als-svc.nytimes.com, reject
 DOMAIN-SUFFIX,amazingcounters.com, reject
 DOMAIN-SUFFIX,amazon-adsystem.com, reject
 DOMAIN-SUFFIX,americash.com, reject
-DOMAIN-SUFFIX,amidsttruly.com, reject
-DOMAIN-SUFFIX,ampscamp.net, reject
 DOMAIN-SUFFIX,amung.us, reject
 DOMAIN-SUFFIX,analytics-fe.digital-cloud-prem.medallia.eu, reject
 DOMAIN-SUFFIX,analytics-production.hapyak.com, reject
@@ -873,6 +872,7 @@ DOMAIN-SUFFIX,analytics.bitrix.info, reject
 DOMAIN-SUFFIX,analytics.cloudron.io, reject
 DOMAIN-SUFFIX,analytics.csasecurityapp.com, reject
 DOMAIN-SUFFIX,analytics.ext.go-tellm.com, reject
+DOMAIN-SUFFIX,analytics.falais.com, reject
 DOMAIN-SUFFIX,analytics.google.com, reject
 DOMAIN-SUFFIX,analytics.htmedia.in, reject
 DOMAIN-SUFFIX,analytics.inlinemanual.com, reject
@@ -897,7 +897,6 @@ DOMAIN-SUFFIX,analytics.tempy.email, reject
 DOMAIN-SUFFIX,analytics.tiktok.com, reject
 DOMAIN-SUFFIX,analytics.xelondigital.com, reject
 DOMAIN-SUFFIX,analytics.yahoo.com, reject
-DOMAIN-SUFFIX,analyticsapi.happypancake.net, reject
 DOMAIN-SUFFIX,ancientact.com, reject
 DOMAIN-SUFFIX,androiddownload.net, reject
 DOMAIN-SUFFIX,aniview.com, reject
@@ -943,7 +942,6 @@ DOMAIN-SUFFIX,aromamirror.com, reject
 DOMAIN-SUFFIX,as.webmd.com, reject
 DOMAIN-SUFFIX,as2.adserverhd.com, reject
 DOMAIN-SUFFIX,aserv.motorsgate.com, reject
-DOMAIN-SUFFIX,asewlfjqwlflkew.com, reject
 DOMAIN-SUFFIX,askdriver.com, reject
 DOMAIN-SUFFIX,aso1.net, reject
 DOMAIN-SUFFIX,assets1.exgfnetwork.com, reject
@@ -984,7 +982,6 @@ DOMAIN-SUFFIX,b-s.tercept.com, reject
 DOMAIN-SUFFIX,b.videoamp.com, reject
 DOMAIN-SUFFIX,b3.videoamp.com, reject
 DOMAIN-SUFFIX,ba.afl.rakuten.co.jp, reject
-DOMAIN-SUFFIX,backbeatmedia.com, reject
 DOMAIN-SUFFIX,backtension.com, reject
 DOMAIN-SUFFIX,bagave.com, reject
 DOMAIN-SUFFIX,bagsurprise.com, reject
@@ -1062,7 +1059,6 @@ DOMAIN-SUFFIX,belstat.com, reject
 DOMAIN-SUFFIX,belstat.nl, reject
 DOMAIN-SUFFIX,benefits.sovendus.com, reject
 DOMAIN-SUFFIX,benfly.net, reject
-DOMAIN-SUFFIX,berp.com, reject
 DOMAIN-SUFFIX,berrytots.com, reject
 DOMAIN-SUFFIX,bespoke.iln8.net, reject
 DOMAIN-SUFFIX,bestboundary.com, reject
@@ -1107,6 +1103,7 @@ DOMAIN-SUFFIX,blueconic.com, reject
 DOMAIN-SUFFIX,blueconic.net, reject
 DOMAIN-SUFFIX,bluekai.com, reject
 DOMAIN-SUFFIX,bluelithium.com, reject
+DOMAIN-SUFFIX,bluenest.net, reject
 DOMAIN-SUFFIX,bluewhaleweb.com, reject
 DOMAIN-SUFFIX,blushingbeast.com, reject
 DOMAIN-SUFFIX,blushingbread.com, reject
@@ -1151,6 +1148,7 @@ DOMAIN-SUFFIX,bttrack.com, reject
 DOMAIN-SUFFIX,bubblyaction.com, reject
 DOMAIN-SUFFIX,buddycanvas.com, reject
 DOMAIN-SUFFIX,bugpuk.ru, reject
+DOMAIN-SUFFIX,bullseye.backbeatmedia.com, reject
 DOMAIN-SUFFIX,buysellads.com, reject
 DOMAIN-SUFFIX,buzzonclick.com, reject
 DOMAIN-SUFFIX,bwp.download.com, reject
@@ -1199,7 +1197,6 @@ DOMAIN-SUFFIX,cattlecommittee.com, reject
 DOMAIN-SUFFIX,causecherry.com, reject
 DOMAIN-SUFFIX,cautiouscredit.com, reject
 DOMAIN-SUFFIX,cbanners.virtuagirlhd.com, reject
-DOMAIN-SUFFIX,cbzxy.com, reject
 DOMAIN-SUFFIX,cdn.bannerflow.com, reject
 DOMAIN-SUFFIX,cdn.branch.io, reject
 DOMAIN-SUFFIX,cdn.freshmarketer.com, reject
@@ -1224,12 +1221,10 @@ DOMAIN-SUFFIX,chart.dk, reject
 DOMAIN-SUFFIX,chartbeat.com, reject
 DOMAIN-SUFFIX,chartbeat.net, reject
 DOMAIN-SUFFIX,chartboost.com, reject
-DOMAIN-SUFFIX,checkmyimp.com, reject
 DOMAIN-SUFFIX,checkstat.nl, reject
 DOMAIN-SUFFIX,cherriescare.com, reject
 DOMAIN-SUFFIX,childlikecrowd.com, reject
 DOMAIN-SUFFIX,chillingtofu.com, reject
-DOMAIN-SUFFIX,chitika.net, reject
 DOMAIN-SUFFIX,chubbycreature.com, reject
 DOMAIN-SUFFIX,citrusad.net, reject
 DOMAIN-SUFFIX,cityads.telus.net, reject
@@ -1291,6 +1286,7 @@ DOMAIN-SUFFIX,clickboothlnk.com, reject
 DOMAIN-SUFFIX,clickbrokers.com, reject
 DOMAIN-SUFFIX,clickcease.com, reject
 DOMAIN-SUFFIX,clickdensity.com, reject
+DOMAIN-SUFFIX,clickedyclick.com, reject
 DOMAIN-SUFFIX,clickfuse.com, reject
 DOMAIN-SUFFIX,clickhereforcellphones.com, reject
 DOMAIN-SUFFIX,clickngo.top, reject
@@ -1403,7 +1399,6 @@ DOMAIN-SUFFIX,counter.snackly.co, reject
 DOMAIN-SUFFIX,counter.yadro.ru, reject
 DOMAIN-SUFFIX,counting.kmindex.ru, reject
 DOMAIN-SUFFIX,coupling-media.de, reject
-DOMAIN-SUFFIX,cowbelltime.com, reject
 DOMAIN-SUFFIX,coxmt.com, reject
 DOMAIN-SUFFIX,cozyhillside.com, reject
 DOMAIN-SUFFIX,cpalead.com, reject
@@ -1413,7 +1408,6 @@ DOMAIN-SUFFIX,cpu.samsungelectronics.com, reject
 DOMAIN-SUFFIX,cpx.to, reject
 DOMAIN-SUFFIX,cpxinteractive.com, reject
 DOMAIN-SUFFIX,cqcounter.com, reject
-DOMAIN-SUFFIX,crabbychin.com, reject
 DOMAIN-SUFFIX,craktraffic.com, reject
 DOMAIN-SUFFIX,crashchance.com, reject
 DOMAIN-SUFFIX,crashlytics.com, reject
@@ -1441,7 +1435,6 @@ DOMAIN-SUFFIX,curbminers.com, reject
 DOMAIN-SUFFIX,curiousmetal.com, reject
 DOMAIN-SUFFIX,curtaincows.com, reject
 DOMAIN-SUFFIX,curveshore.com, reject
-DOMAIN-SUFFIX,cushiondrum.com, reject
 DOMAIN-SUFFIX,customad.cnn.com, reject
 DOMAIN-SUFFIX,customads.co, reject
 DOMAIN-SUFFIX,customerevents.netflix.com, reject
@@ -1489,7 +1482,6 @@ DOMAIN-SUFFIX,detectdiscovery.com, reject
 DOMAIN-SUFFIX,dev.visualwebsiteoptimizer.com, reject
 DOMAIN-SUFFIX,dewdroplagoon.com, reject
 DOMAIN-SUFFIX,dianomi.com, reject
-DOMAIN-SUFFIX,dicecandies.com, reject
 DOMAIN-SUFFIX,didtheyreadit.com, reject
 DOMAIN-SUFFIX,digestiondrawer.com, reject
 DOMAIN-SUFFIX,digital-ads.s3.amazonaws.com, reject
@@ -1498,7 +1490,6 @@ DOMAIN-SUFFIX,direct-promo.pro, reject
 DOMAIN-SUFFIX,directaclick.com, reject
 DOMAIN-SUFFIX,directorym.com, reject
 DOMAIN-SUFFIX,discountclick.com, reject
-DOMAIN-SUFFIX,discover-tech.io, reject
 DOMAIN-SUFFIX,discreetfield.com, reject
 DOMAIN-SUFFIX,displayvertising.com, reject
 DOMAIN-SUFFIX,disqusads.com, reject
@@ -1517,7 +1508,6 @@ DOMAIN-SUFFIX,dockdigestion.com, reject
 DOMAIN-SUFFIX,dogcollarfavourbluff.com, reject
 DOMAIN-SUFFIX,domaining.in, reject
 DOMAIN-SUFFIX,domdex.com, reject
-DOMAIN-SUFFIX,doqpm.click, reject
 DOMAIN-SUFFIX,dotmetrics.net, reject
 DOMAIN-SUFFIX,dotomi.com, reject
 DOMAIN-SUFFIX,doubleclick.com, reject
@@ -1615,6 +1605,7 @@ DOMAIN-SUFFIX,evadavdsp.pro, reject
 DOMAIN-SUFFIX,evencoating.com, reject
 DOMAIN-SUFFIX,eventexistence.com, reject
 DOMAIN-SUFFIX,events-eu.freshsuccess.com, reject
+DOMAIN-SUFFIX,events-temp.artlist.io, reject
 DOMAIN-SUFFIX,events-us.freshsuccess.com, reject
 DOMAIN-SUFFIX,events.hotjar.io, reject
 DOMAIN-SUFFIX,everestads.net, reject
@@ -1663,6 +1654,7 @@ DOMAIN-SUFFIX,fast-redirecting.com, reject
 DOMAIN-SUFFIX,fastclick.com, reject
 DOMAIN-SUFFIX,fastclick.com.edgesuite.net, reject
 DOMAIN-SUFFIX,fastclick.net, reject
+DOMAIN-SUFFIX,fastertrain.com, reject
 DOMAIN-SUFFIX,fastly-insights.com, reject
 DOMAIN-SUFFIX,faultycanvas.com, reject
 DOMAIN-SUFFIX,fave.co, reject
@@ -1799,6 +1791,7 @@ DOMAIN-SUFFIX,gostats.com, reject
 DOMAIN-SUFFIX,gothamads.com, reject
 DOMAIN-SUFFIX,gotraffic.net, reject
 DOMAIN-SUFFIX,gp.dejanews.com, reject
+DOMAIN-SUFFIX,grammarbaby.com, reject
 DOMAIN-SUFFIX,grandfatherguitar.com, reject
 DOMAIN-SUFFIX,granlite.com, reject
 DOMAIN-SUFFIX,grapeshot.co.uk, reject
@@ -1900,7 +1893,6 @@ DOMAIN-SUFFIX,iad.anm.co.uk, reject
 DOMAIN-SUFFIX,iadnet.com, reject
 DOMAIN-SUFFIX,ibillboard.com, reject
 DOMAIN-SUFFIX,icptrack.com, reject
-DOMAIN-SUFFIX,icywinter.com, reject
 DOMAIN-SUFFIX,id5-sync.com, reject
 DOMAIN-SUFFIX,idealadvertising.net, reject
 DOMAIN-SUFFIX,idevaffiliate.com, reject
@@ -1919,7 +1911,6 @@ DOMAIN-SUFFIX,imagecash.net, reject
 DOMAIN-SUFFIX,images-pw.secureserver.net, reject
 DOMAIN-SUFFIX,img.prohardver.hu, reject
 DOMAIN-SUFFIX,imgpromo.easyrencontre.com, reject
-DOMAIN-SUFFIX,immensehoney.com, reject
 DOMAIN-SUFFIX,imonomy.com, reject
 DOMAIN-SUFFIX,imp.i312864.net, reject
 DOMAIN-SUFFIX,impchkdsp.com, reject
@@ -1967,7 +1958,6 @@ DOMAIN-SUFFIX,internalcondition.com, reject
 DOMAIN-SUFFIX,internetfuel.com, reject
 DOMAIN-SUFFIX,interreklame.de, reject
 DOMAIN-SUFFIX,ioam.de, reject
-DOMAIN-SUFFIX,ip.ro, reject
 DOMAIN-SUFFIX,iperceptions.com, reject
 DOMAIN-SUFFIX,ipredictive.com, reject
 DOMAIN-SUFFIX,ipstack.com, reject
@@ -2080,6 +2070,7 @@ DOMAIN-SUFFIX,lifeimpressions.net, reject
 DOMAIN-SUFFIX,liftdna.com, reject
 DOMAIN-SUFFIX,ligatus.com, reject
 DOMAIN-SUFFIX,ligatus.de, reject
+DOMAIN-SUFFIX,lighteatery.com, reject
 DOMAIN-SUFFIX,lightspeedcash.com, reject
 DOMAIN-SUFFIX,lightstep.medium.systems, reject
 DOMAIN-SUFFIX,lijit.com, reject
@@ -2292,6 +2283,7 @@ DOMAIN-SUFFIX,monetizer101.com, reject
 DOMAIN-SUFFIX,monkeyapes.com, reject
 DOMAIN-SUFFIX,monsterpops.com, reject
 DOMAIN-SUFFIX,mookie1.com, reject
+DOMAIN-SUFFIX,moonwager.com, reject
 DOMAIN-SUFFIX,mopub.com, reject
 DOMAIN-SUFFIX,morefolks.com, reject
 DOMAIN-SUFFIX,motionlessmeeting.com, reject
@@ -2306,7 +2298,6 @@ DOMAIN-SUFFIX,mrskincash.com, reject
 DOMAIN-SUFFIX,mstrlytcs.com, reject
 DOMAIN-SUFFIX,mtrcs.samba.tv, reject
 DOMAIN-SUFFIX,mtree.com, reject
-DOMAIN-SUFFIX,mtrtb.com, reject
 DOMAIN-SUFFIX,munchkin.marketo.net, reject
 DOMAIN-SUFFIX,mundanenail.com, reject
 DOMAIN-SUFFIX,mushroomgods.com, reject
@@ -2331,7 +2322,6 @@ DOMAIN-SUFFIX,mysketchpad.com, reject
 DOMAIN-SUFFIX,mystat-in.net, reject
 DOMAIN-SUFFIX,mystat.pl, reject
 DOMAIN-SUFFIX,mytop-in.net, reject
-DOMAIN-SUFFIX,myweb3id.io, reject
 DOMAIN-SUFFIX,n69.com, reject
 DOMAIN-SUFFIX,naj.sk, reject
 DOMAIN-SUFFIX,nakedly.ai, reject
@@ -2367,6 +2357,7 @@ DOMAIN-SUFFIX,neudesicmediagroup.com, reject
 DOMAIN-SUFFIX,newads.bangbros.com, reject
 DOMAIN-SUFFIX,newnet.qsrch.com, reject
 DOMAIN-SUFFIX,newnudecash.com, reject
+DOMAIN-SUFFIX,news-bobeho.com, reject
 DOMAIN-SUFFIX,news-cdn.site, reject
 DOMAIN-SUFFIX,newsadsppush.com, reject
 DOMAIN-SUFFIX,newsbotnet.com, reject
@@ -2414,7 +2405,6 @@ DOMAIN-SUFFIX,offer.sponsorpay.com, reject
 DOMAIN-SUFFIX,offerforge.com, reject
 DOMAIN-SUFFIX,offermatica.com, reject
 DOMAIN-SUFFIX,offers.gateway-lts450.com, reject
-DOMAIN-SUFFIX,offers.ltsc-has.com, reject
 DOMAIN-SUFFIX,offshoregeology.com, reject
 DOMAIN-SUFFIX,ogads-pa.googleapis.com, reject
 DOMAIN-SUFFIX,oglasi.posjetnica.com, reject
@@ -2469,6 +2459,7 @@ DOMAIN-SUFFIX,orientedargument.com, reject
 DOMAIN-SUFFIX,orionember.com, reject
 DOMAIN-SUFFIX,ota.cartrawler.com, reject
 DOMAIN-SUFFIX,otheve.beacon.qq.com, reject
+DOMAIN-SUFFIX,otidapi.com, reject
 DOMAIN-SUFFIX,otto-images.developershed.com, reject
 DOMAIN-SUFFIX,ourdreamstaticpages.pages.dev, reject
 DOMAIN-SUFFIX,outbrain.com, reject
@@ -2492,6 +2483,7 @@ DOMAIN-SUFFIX,pagerank-ranking.de, reject
 DOMAIN-SUFFIX,pageranktop.com, reject
 DOMAIN-SUFFIX,painstakingpickle.com, reject
 DOMAIN-SUFFIX,paleleaf.com, reject
+DOMAIN-SUFFIX,pangle.io, reject
 DOMAIN-SUFFIX,panickypancake.com, reject
 DOMAIN-SUFFIX,panoramicplane.com, reject
 DOMAIN-SUFFIX,parachutehome.sjv.io, reject
@@ -2550,7 +2542,6 @@ DOMAIN-SUFFIX,pixel.yabidos.com, reject
 DOMAIN-SUFFIX,placed.com, reject
 DOMAIN-SUFFIX,placeframe.com, reject
 DOMAIN-SUFFIX,placidactivity.com, reject
-DOMAIN-SUFFIX,platc-tester.com, reject
 DOMAIN-SUFFIX,plausible.avris.it, reject
 DOMAIN-SUFFIX,plausibleio.workers.dev, reject
 DOMAIN-SUFFIX,play4traffic.com, reject
@@ -2592,7 +2583,6 @@ DOMAIN-SUFFIX,postrelease.com, reject
 DOMAIN-SUFFIX,powerium.net, reject
 DOMAIN-SUFFIX,ppc.adhere.marchex.com, reject
 DOMAIN-SUFFIX,pr-star.de, reject
-DOMAIN-SUFFIX,praddpro.de, reject
 DOMAIN-SUFFIX,prchecker.info, reject
 DOMAIN-SUFFIX,prebid.org, reject
 DOMAIN-SUFFIX,predictad.com, reject
@@ -2826,6 +2816,8 @@ DOMAIN-SUFFIX,s.adroll.com, reject
 DOMAIN-SUFFIX,s.appreports.net, reject
 DOMAIN-SUFFIX,s.click.aliexpress.com, reject
 DOMAIN-SUFFIX,s.dmmew.com, reject
+DOMAIN-SUFFIX,s.ocado.com, reject
+DOMAIN-SUFFIX,s.onlinharshmadia.com, reject
 DOMAIN-SUFFIX,s.uuidksinc.net, reject
 DOMAIN-SUFFIX,s20dh7e9dh.com, reject
 DOMAIN-SUFFIX,s2d6.com, reject
@@ -2875,7 +2867,6 @@ DOMAIN-SUFFIX,sedotracker.com, reject
 DOMAIN-SUFFIX,segment-cdn.producthunt.com, reject
 DOMAIN-SUFFIX,selectivesummer.com, reject
 DOMAIN-SUFFIX,semasio.net, reject
-DOMAIN-SUFFIX,sendmepixel.com, reject
 DOMAIN-SUFFIX,seraphichorizon.com, reject
 DOMAIN-SUFFIX,serendipityecho.com, reject
 DOMAIN-SUFFIX,serv0.com, reject
@@ -2886,6 +2877,7 @@ DOMAIN-SUFFIX,servedbyadbutler.com, reject
 DOMAIN-SUFFIX,servedbyopenx.com, reject
 DOMAIN-SUFFIX,servethis.com, reject
 DOMAIN-SUFFIX,services.hearstmags.com, reject
+DOMAIN-SUFFIX,session-replay.browser-intake-datadoghq.com, reject
 DOMAIN-SUFFIX,session.bugsnag.kindle.amazon.dev, reject
 DOMAIN-SUFFIX,sessioncam.com, reject
 DOMAIN-SUFFIX,sexcounter.com, reject
@@ -2905,12 +2897,13 @@ DOMAIN-SUFFIX,shiverscissors.com, reject
 DOMAIN-SUFFIX,shockinggrass.com, reject
 DOMAIN-SUFFIX,shoppingads.com, reject
 DOMAIN-SUFFIX,showads.pubmatic.com, reject
+DOMAIN-SUFFIX,shredform.com, reject
 DOMAIN-SUFFIX,shrillspoon.com, reject
 DOMAIN-SUFFIX,shxtrk.com, reject
 DOMAIN-SUFFIX,sicksmash.com, reject
-DOMAIN-SUFFIX,sidebar.angelfire.com, reject
 DOMAIN-SUFFIX,signalayer.com, reject
 DOMAIN-SUFFIX,signalszone.com, reject
+DOMAIN-SUFFIX,sillyconfusion.com, reject
 DOMAIN-SUFFIX,sillyscrew.com, reject
 DOMAIN-SUFFIX,silvermob.com, reject
 DOMAIN-SUFFIX,simpleanalytics.io, reject
@@ -2966,7 +2959,6 @@ DOMAIN-SUFFIX,soicos.com, reject
 DOMAIN-SUFFIX,sombersea.com, reject
 DOMAIN-SUFFIX,sombersquirrel.com, reject
 DOMAIN-SUFFIX,sombersurprise.com, reject
-DOMAIN-SUFFIX,somniture.stuff.co.nz, reject
 DOMAIN-SUFFIX,somoaudience.com, reject
 DOMAIN-SUFFIX,sonobi.com, reject
 DOMAIN-SUFFIX,sourcepoint.vice.com, reject
@@ -3012,6 +3004,7 @@ DOMAIN-SUFFIX,srvtrck.com, reject
 DOMAIN-SUFFIX,srwww1.com, reject
 DOMAIN-SUFFIX,sshowads.pubmatic.com, reject
 DOMAIN-SUFFIX,sskzlabs.com, reject
+DOMAIN-SUFFIX,sstrk.printemps.com, reject
 DOMAIN-SUFFIX,st.dynamicyield.com, reject
 DOMAIN-SUFFIX,st.pubmatic.com, reject
 DOMAIN-SUFFIX,stack-sonar.com, reject
@@ -3104,6 +3097,7 @@ DOMAIN-SUFFIX,sw88.espn.com, reject
 DOMAIN-SUFFIX,swankysquare.com, reject
 DOMAIN-SUFFIX,swingslip.com, reject
 DOMAIN-SUFFIX,swordgoose.com, reject
+DOMAIN-SUFFIX,synctrack.io, reject
 DOMAIN-SUFFIX,synonymoussticks.com, reject
 DOMAIN-SUFFIX,systemssummit.com, reject
 DOMAIN-SUFFIX,t.appsflyer.com, reject
@@ -3141,7 +3135,6 @@ DOMAIN-SUFFIX,tags.tiqcdn.com, reject
 DOMAIN-SUFFIX,tagtoo.com, reject
 DOMAIN-SUFFIX,tailsweep.com, reject
 DOMAIN-SUFFIX,tailsweep.se, reject
-DOMAIN-SUFFIX,takethatad.com, reject
 DOMAIN-SUFFIX,tamgrt.com, reject
 DOMAIN-SUFFIX,tangibleteam.com, reject
 DOMAIN-SUFFIX,tangyamount.com, reject
@@ -3213,7 +3206,6 @@ DOMAIN-SUFFIX,tinybluewhale.com, reject
 DOMAIN-SUFFIX,tinytendency.com, reject
 DOMAIN-SUFFIX,tiresomethunder.com, reject
 DOMAIN-SUFFIX,tkbo.com, reject
-DOMAIN-SUFFIX,tls.telemetry.swe.quicinc.com, reject
 DOMAIN-SUFFIX,tlvmedia.com, reject
 DOMAIN-SUFFIX,tm.br.de, reject
 DOMAIN-SUFFIX,tnkexchange.com, reject
@@ -3233,6 +3225,7 @@ DOMAIN-SUFFIX,toplista.mw.hu, reject
 DOMAIN-SUFFIX,toplistcity.com, reject
 DOMAIN-SUFFIX,topsir.com, reject
 DOMAIN-SUFFIX,topsites.com.br, reject
+DOMAIN-SUFFIX,topsolutions.ttrk.io, reject
 DOMAIN-SUFFIX,topstats.com, reject
 DOMAIN-SUFFIX,totemcash.com, reject
 DOMAIN-SUFFIX,touchclarity.com, reject
@@ -3273,14 +3266,17 @@ DOMAIN-SUFFIX,trackedlink.net, reject
 DOMAIN-SUFFIX,trackedweb.net, reject
 DOMAIN-SUFFIX,tracker.bannerflow.com, reject
 DOMAIN-SUFFIX,tracker.cdnbye.com, reject
+DOMAIN-SUFFIX,tracker.clawodoo.com, reject
 DOMAIN-SUFFIX,tracker.colatv88xb.cc, reject
 DOMAIN-SUFFIX,tracker.icerocket.com, reject
+DOMAIN-SUFFIX,tracker.metricool.com, reject
 DOMAIN-SUFFIX,tracker.mmdlv.it, reject
 DOMAIN-SUFFIX,tracker.optin-lead.com, reject
 DOMAIN-SUFFIX,tracker.samplicio.us, reject
 DOMAIN-SUFFIX,tracking.adstrategysites.com, reject
 DOMAIN-SUFFIX,tracking.casheddy.com, reject
 DOMAIN-SUFFIX,tracking.cybertips.uk, reject
+DOMAIN-SUFFIX,tracking.effinity.fr, reject
 DOMAIN-SUFFIX,tracking.epicgames.com, reject
 DOMAIN-SUFFIX,tracking.gauchosurf.com, reject
 DOMAIN-SUFFIX,tracking.hostgator.com, reject
@@ -3335,14 +3331,18 @@ DOMAIN-SUFFIX,triplelift.com, reject
 DOMAIN-SUFFIX,triptease.io, reject
 DOMAIN-SUFFIX,trk.4ff.pro, reject
 DOMAIN-SUFFIX,trk.bc.shutterfly.com, reject
+DOMAIN-SUFFIX,trk.cultura.com, reject
+DOMAIN-SUFFIX,trk.gamebassadors.network, reject
 DOMAIN-SUFFIX,trk.pinterest.com, reject
 DOMAIN-SUFFIX,trk.techtarget.com, reject
+DOMAIN-SUFFIX,trk.verify-session.com, reject
 DOMAIN-SUFFIX,trk1.avdlink.net, reject
 DOMAIN-SUFFIX,trk42.net, reject
 DOMAIN-SUFFIX,trkm.mg.thegoodybag.co.uk, reject
 DOMAIN-SUFFIX,trkn.us, reject
 DOMAIN-SUFFIX,trkoptimizer.com, reject
 DOMAIN-SUFFIX,trkpnt.ongage.net, reject
+DOMAIN-SUFFIX,trkr.aso1.net, reject
 DOMAIN-SUFFIX,trkweb.clinch.co, reject
 DOMAIN-SUFFIX,trmit.com, reject
 DOMAIN-SUFFIX,truckstomatoes.com, reject
@@ -3360,6 +3360,7 @@ DOMAIN-SUFFIX,tubemogul.com, reject
 DOMAIN-SUFFIX,tumbleicicle.com, reject
 DOMAIN-SUFFIX,turboadv.com, reject
 DOMAIN-SUFFIX,turn.com, reject
+DOMAIN-SUFFIX,tvscipixel.com, reject
 DOMAIN-SUFFIX,twelvedawn.com, reject
 DOMAIN-SUFFIX,twisty.net, reject
 DOMAIN-SUFFIX,twittad.com, reject
@@ -3383,6 +3384,7 @@ DOMAIN-SUFFIX,unbecominglamp.com, reject
 DOMAIN-SUFFIX,understoodocean.com, reject
 DOMAIN-SUFFIX,undertone.com, reject
 DOMAIN-SUFFIX,unidentifiedanalytics.web.app, reject
+DOMAIN-SUFFIX,unifybots.com, reject
 DOMAIN-SUFFIX,unloadyourself.com, reject
 DOMAIN-SUFFIX,unruly.co, reject
 DOMAIN-SUFFIX,unrulymedia.com, reject
@@ -3432,7 +3434,6 @@ DOMAIN-SUFFIX,vidora.com, reject
 DOMAIN-SUFFIX,view4cash.de, reject
 DOMAIN-SUFFIX,viglink.com, reject
 DOMAIN-SUFFIX,vilenexus.com, reject
-DOMAIN-SUFFIX,virtualvincent.com, reject
 DOMAIN-SUFFIX,visiblemeasures.com, reject
 DOMAIN-SUFFIX,visistat.com, reject
 DOMAIN-SUFFIX,visitbox.de, reject
@@ -3447,6 +3448,7 @@ DOMAIN-SUFFIX,voluumtrk2.com, reject
 DOMAIN-SUFFIX,vpon.com, reject
 DOMAIN-SUFFIX,vrs.cz, reject
 DOMAIN-SUFFIX,vtracy.de, reject
+DOMAIN-SUFFIX,vtrk.dv.tech, reject
 DOMAIN-SUFFIX,vungle.com, reject
 DOMAIN-SUFFIX,w55c.net, reject
 DOMAIN-SUFFIX,wa.and.co.uk, reject
@@ -3495,6 +3497,7 @@ DOMAIN-SUFFIX,widget.educationdynamics.com, reject
 DOMAIN-SUFFIX,widget.privy.com, reject
 DOMAIN-SUFFIX,widgets.teads-xo.com, reject
 DOMAIN-SUFFIX,wikia-ads.wikia.com, reject
+DOMAIN-SUFFIX,wikiquotations.com, reject
 DOMAIN-SUFFIX,win.iqm.com, reject
 DOMAIN-SUFFIX,window.nixnet.cz, reject
 DOMAIN-SUFFIX,wintricksbanner.googlepages.com, reject
@@ -3520,7 +3523,6 @@ DOMAIN-SUFFIX,www.kaplanindex.com, reject
 DOMAIN-SUFFIX,www.photo-ads.co.uk, reject
 DOMAIN-SUFFIX,www8.glam.com, reject
 DOMAIN-SUFFIX,wwwpromoter.com, reject
-DOMAIN-SUFFIX,x-traceur.com, reject
 DOMAIN-SUFFIX,x6.yakiuchi.com, reject
 DOMAIN-SUFFIX,xad.com, reject
 DOMAIN-SUFFIX,xapads.com, reject
